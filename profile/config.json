@@ -1,0 +1,127 @@
+{
+  "username": "AdelFiras52",
+  "header": {
+    "name": "FIRAS",
+    "role": "Computer Engineering Student · Cloud & DevOps · AI · IoT",
+    "location": "Tunis, Tunisia",
+    "avatar": "profile/avatar.jpg",
+    "avatarCrop": {
+      "top": 0.06,
+      "left": 0.14,
+      "width": 0.72,
+      "height": 0.72
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building cloud-native apps, CI/CD & MCP agents",
+      "date": "today"
+    },
+    {
+      "message": "chore: exploring Kubernetes, Kafka & real-time IoT",
+      "date": "this week"
+    },
+    {
+      "message": "ship: PulseCity urban monitoring & Mini ATE MCP",
+      "date": "last month"
+    },
+    {
+      "message": "init: started Computer Engineering journey at FST",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "C", "slug": "c" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Kubernetes", "slug": "kubernetes" },
+    { "name": "Jenkins", "slug": "jenkins" },
+    { "name": "GitHub Actions", "slug": "githubactions" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Kafka", "slug": "apachekafka" },
+    { "name": "TensorFlow", "slug": "tensorflow" },
+    { "name": "Scikit-learn", "slug": "scikitlearn" },
+    { "name": "MQTT", "slug": "mqtt" },
+    { "name": "Arduino", "slug": "arduino" }
+  ],
+  "projects": [
+    {
+      "name": "pulsecity",
+      "url": "https://github.com/AdelFiras52/pulsecity",
+      "description": "Cloud-native intelligent urban monitoring platform using Kafka, FastAPI, Kubernetes, Prometheus & Grafana.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["Kafka", "FastAPI", "Kubernetes"]
+    },
+    {
+      "name": "smart-energy-hub",
+      "url": "https://github.com/AdelFiras52/smart-energy-hub",
+      "description": "IoT energy monitoring system with real-time dashboards, anomaly detection & energy forecasting.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["IoT", "Anomaly ML", "Dashboards"]
+    },
+    {
+      "name": "mini-ate-mcp",
+      "url": "https://github.com/AdelFiras52/mini-ate-mcp",
+      "description": "Dockerized simulated ATE platform with FastMCP tools, automated testing and Jenkins CI/CD.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["FastMCP", "Docker", "Jenkins"]
+    },
+    {
+      "name": "ros2_robot",
+      "url": "https://github.com/AdelFiras52/ros2_robot",
+      "description": "ROS2 robotics control interface and embedded telemetry workflow for autonomous systems.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "tags": ["ROS2", "Embedded", "Telemetry"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@AdelFiras52",
+      "url": "https://github.com/AdelFiras52",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "firas-adel",
+      "url": "https://www.linkedin.com/in/firas-adel-71781812a/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "adelfiras78@gmail.com",
+      "url": "mailto:adelfiras78@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "AdelFiras52/portfolio",
+      "url": "https://github.com/AdelFiras52/portfolio",
+      "icon": "portfolio"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
